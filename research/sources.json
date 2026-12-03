@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "source": "https://www.google.com/maps?cid=15268300083813523199",
+    "method": "親によるGoogleマップ公開表示の直接確認",
+    "csvName": "Wagyu Yakiniku Onigiri HAYASHI Kamata｜和牛焼肉おにぎり はやし 蒲田",
+    "weeklyHours": {
+      "日曜日の営業時間": "17:00-23:00",
+      "月曜日の営業時間": "17:00-23:30",
+      "火曜日の営業時間": "17:00-23:30",
+      "水曜日の営業時間": "17:00-23:30",
+      "木曜日の営業時間": "17:00-23:30",
+      "金曜日の営業時間": "17:00-23:30",
+      "土曜日の営業時間": "17:00-23:30"
+    },
+    "checkedDate": "2026-12-03"
+  },
+  "sources": [
+    "https://tabelog.com/tokyo/A1315/A131503/13298242/",
+    "https://tabelog.com/tokyo/A1315/A131503/13298242/dtlmenu/",
+    "https://www.google.com/maps?cid=15268300083813523199"
+  ],
+  "photoSource": {
+    "folder": "1ev_GRZCKz5m2DaN9bYpb6t2H1m_giuvB",
+    "hero": {
+      "driveId": "1lz3AgSHTgQaqaGOMGdiNQsv3ImACpcmp",
+      "title": "IMG_7437.png",
+      "width": 1600,
+      "height": 1067
+    },
+    "detail": {
+      "driveId": "1qTWd9m1ACiUlB4sYgscqNxusJ_XSbRsM",
+      "title": "IMG_7433.png",
+      "width": 1600,
+      "height": 1067
+    }
+  },
+  "omissions": [
+    "祝日L.O.表記が料理・飲料区分と異なるため固定せず予約確認。",
+    "Instagramは食べログ公式アカウントから照合、プロフィール直接表示は親側確認要。",
+    "Google Maps公開名・公開NAPを確認。通常営業時間はGoogle最新CSVを優先し、公式・投稿の旧時刻はサイト本文から除外。祝日・臨時変更は予約時確認。"
+  ],
+  "instagramDirectProfileVerified": true
+}
